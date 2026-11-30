@@ -15,3 +15,5 @@ Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007
 - 2026-11-30 | https://anchor2024.blogspot.com/2026/11/-ai-tools-more-productive-2026.html | AI Tools | pins/2026-11/pin-ai-tools-more-productive-2026.jpg | https://www.pinterest.com/pin/683139837274810154/
 - 2026-11-30 | https://anchor2024.blogspot.com/2026/11/best-note-taking-apps-2026.html | Productivity Apps & Tips | pins/2026-11/pin-best-note-taking-apps-2026.jpg | https://www.pinterest.com/pin/683139837274810155/
 - 2026-11-30 | https://anchor2024.blogspot.com/2026/11/best-ai-meeting-note-takers-2026.html | Productivity Apps & Tips | pins/2026-11/pin-best-ai-meeting-note-takers-2026.jpg | https://www.pinterest.com/pin/683139837274810156/
+- 2026-11-30 | https://anchor2024.blogspot.com/2026/11/gpt-6-2-sol-vs-gemini-4-neon.html | AI Tools | pins/2026-11/pin-gpt-6-2-sol-vs-gemini-4-neon.jpg | https://www.pinterest.com/pin/683139837274817607/
+- 2026-11-30 | https://anchor2024.blogspot.com/2026/11/google-gemini-sheets-ai-3000-cells.html | Productivity Apps & Tips | pins/2026-11/pin-google-gemini-sheets-ai-3000-cells.jpg | https://www.pinterest.com/pin/683139837274817608/
