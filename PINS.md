@@ -1,0 +1,17 @@
+# SmartToolPicks — Pinterest log
+
+Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007`).
+
+## Boards
+- AI Tools — 683139905917633424
+- Productivity Apps & Tips — 683139905917633425
+- Free Tools & Software Comparisons — 683139905917633426
+
+## Extra post URLs to pin (added by the user; the homepage only lists the latest posts)
+<!-- one per line: - <title> — <url> -->
+
+## Pins published
+<!-- - YYYY-MM-DD | post URL | board | pin image file | pin URL -->
+- 2026-11-30 | https://anchor2024.blogspot.com/2026/11/-ai-tools-more-productive-2026.html | AI Tools | pins/2026-11/pin-ai-tools-more-productive-2026.jpg | https://www.pinterest.com/pin/683139837274810154/
+- 2026-11-30 | https://anchor2024.blogspot.com/2026/11/best-note-taking-apps-2026.html | Productivity Apps & Tips | pins/2026-11/pin-best-note-taking-apps-2026.jpg | https://www.pinterest.com/pin/683139837274810155/
+- 2026-11-30 | https://anchor2024.blogspot.com/2026/11/best-ai-meeting-note-takers-2026.html | Productivity Apps & Tips | pins/2026-11/pin-best-ai-meeting-note-takers-2026.jpg | https://www.pinterest.com/pin/683139837274810156/
