@@ -19,3 +19,4 @@ Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007
 - 2026-11-30 | https://anchor2024.blogspot.com/2026/11/google-gemini-sheets-ai-3000-cells.html | Productivity Apps & Tips | pins/2026-11/pin-google-gemini-sheets-ai-3000-cells.jpg | https://www.pinterest.com/pin/683139837274817608/
 - 2026-11-30 | https://anchor2024.blogspot.com/2026/11/microsoft-mai-code-2-ai-coding-models.html | AI Tools | pins/2026-11/pin-microsoft-mai-code-2-ai-coding-models.jpg | https://www.pinterest.com/pin/683139837274819293/
 - 2026-12-01 | https://anchor2024.blogspot.com/2026/12/blog-post.html | AI Tools | pins/2026-12/pin-canva-mcp-explained.jpg | https://www.pinterest.com/pin/683139837274837080/
+- 2026-12-01 | https://anchor2024.blogspot.com/2026/12/blog-post_01.html | AI Tools | pins/2026-12/pin-aws-project-c2-ai-bugs.jpg | https://www.pinterest.com/pin/683139837274837168/
