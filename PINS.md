@@ -9,6 +9,8 @@ Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007
 
 ## Extra post URLs to pin (added by the user; the homepage only lists the latest posts)
 <!-- one per line: - <title> — <url> -->
+- Canva vs Adobe Express (2026) — https://anchor2024.blogspot.com/2026/11/canva-vs-adobe-express.html
+- CapCut vs InShot: Best Free Video Editor (2026) — https://anchor2024.blogspot.com/2026/11/capcut-vs-inshot.html
 
 ## Pins published
 <!-- - YYYY-MM-DD | post URL | board | pin image file | pin URL -->
