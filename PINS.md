@@ -9,6 +9,16 @@ Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007
 
 ## Extra post URLs to pin (added by the user; the homepage only lists the latest posts)
 <!-- one per line: - <title> — <url> -->
+- Best Free Password Managers (2026) — https://anchor2024.blogspot.com/2026/11/best-free-password-managers.html
+- 7 Best Free AI Image Generators (2026) — https://anchor2024.blogspot.com/2026/11/7-best-free-ai-image-generators-in-2026.html
+- Grammarly vs QuillBot (2026) — https://anchor2024.blogspot.com/2026/11/grammarly-vs-quillbot.html
+- Perplexity vs ChatGPT Search (2026) — https://anchor2024.blogspot.com/2026/11/perplexity-vs-chatgpt-search.html
+- Notion vs Obsidian (2026) — https://anchor2024.blogspot.com/2026/11/notion-vs-obsidian.html
+- Trello vs Asana for Small Teams (2026) — https://anchor2024.blogspot.com/2026/11/trello-vs-asana.html
+- Zoom vs Google Meet (2026) — https://anchor2024.blogspot.com/2026/11/zoom-vs-google-meet.html
+- 7 Best Free AI Presentation Makers (2026) — https://anchor2024.blogspot.com/2026/11/best-free-ai-presentation-makers.html
+- 10 Best Free AI Tools for Students (2026) — https://anchor2024.blogspot.com/2026/11/best-free-ai-tools-for-students.html
+- Best Free VPNs (2026) — https://anchor2024.blogspot.com/2026/11/best-free-vpns.html
 - Canva vs Adobe Express (2026) — https://anchor2024.blogspot.com/2026/11/canva-vs-adobe-express.html
 - CapCut vs InShot: Best Free Video Editor (2026) — https://anchor2024.blogspot.com/2026/11/capcut-vs-inshot.html
 
