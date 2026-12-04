@@ -37,3 +37,4 @@ Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007
 - 2026-12-03 | https://anchor2024.blogspot.com/2026/12/blog-post_02.html | AI Tools | pins/2026-12/pin-gpt-6-2-astra-uk-cyber-test.jpg | https://www.pinterest.com/pin/683139837274863620/
 - 2026-12-03 | https://anchor2024.blogspot.com/2026/12/meta-muse-instagram-dms-ai-assistant-guide.html | AI Tools | pins/2026-12/pin-meta-muse-instagram-dms.jpg | https://www.pinterest.com/pin/683139837274871115/
 - 2026-12-04 | https://anchor2024.blogspot.com/2026/11/7-best-free-ai-image-generators-in-2026.html | Free Tools & Software Comparisons | pins/2026-12/pin-best-free-ai-image-generators.jpg | https://www.pinterest.com/pin/683139837274880820/
+- 2026-12-04 | https://anchor2024.blogspot.com/2026/12/amazon-ergo-ai-coding-model-guide.html | AI Tools | pins/2026-12/pin-amazon-ergo-ai-coding-model.jpg | https://www.pinterest.com/pin/683139837274880852/
