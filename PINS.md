@@ -45,3 +45,4 @@ Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007
 - 2026-12-06 | https://anchor2024.blogspot.com/2026/12/ai-encryption-warning-nsa-google-openai.html | AI Tools | pins/2026-12/pin-ai-encryption-warning-nsa-google-openai.jpg | https://www.pinterest.com/pin/683139837274921107/
 - 2026-12-07 | https://anchor2024.blogspot.com/2026/12/microsoft-mai-transcribe-2-5-ai-transcription_01750210762.html | AI Tools | pins/2026-12/pin-microsoft-mai-transcribe-2-5.jpg | https://www.pinterest.com/pin/683139837274932072/
 - 2026-12-07 | https://anchor2024.blogspot.com/2026/12/microsoft-mai-transcribe-2-5-ai-transcription.html | AI Tools | pins/2026-12/pin-google-gemini-4-live.jpg | https://www.pinterest.com/pin/683139837274938332/
+- 2026-12-08 | https://anchor2024.blogspot.com/2026/11/notion-vs-obsidian.html | Productivity Apps & Tips | pins/2026-12/pin-notion-vs-obsidian.jpg | https://www.pinterest.com/pin/683139837274949094/
