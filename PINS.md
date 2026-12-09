@@ -48,3 +48,4 @@ Pinterest account (Windsor.ai connector `pinterest_organic`, account `abdocoq007
 - 2026-12-08 | https://anchor2024.blogspot.com/2026/11/notion-vs-obsidian.html | Productivity Apps & Tips | pins/2026-12/pin-notion-vs-obsidian.jpg | https://www.pinterest.com/pin/683139837274949094/
 - 2026-12-08 | https://anchor2024.blogspot.com/2026/12/openai-microsoft-nvidia-ai-agent-interoperability.html | AI Tools | pins/2026-12/pin-ai-agents-interoperable-context.jpg | https://www.pinterest.com/pin/683139837274949120/
 - 2026-12-08 | https://anchor2024.blogspot.com/2026/12/blog-post_07.html | AI Tools | pins/2026-12/pin-best-ai-tools-small-businesses.jpg | https://www.pinterest.com/pin/683139837274956875/
+- 2026-12-09 | https://anchor2024.blogspot.com/2026/11/trello-vs-asana.html | Productivity Apps & Tips | pins/2026-12/pin-trello-vs-asana.jpg | https://www.pinterest.com/pin/683139837274967058/
